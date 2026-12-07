@@ -13,17 +13,36 @@ pub trait Component {
     fn shutdown(&mut self) -> error::Result<()>;
     fn health_check(&self) -> error::Result<()>;
 }
-pub struct AppsComponent { service: service::Service }
+pub struct AppsComponent {
+    service: service::Service,
+}
 impl AppsComponent {
-    pub fn new(config: Config) -> Self { Self { service: service::Service::new(config) } }
+    pub fn new(config: Config) -> Self {
+        Self {
+            service: service::Service::new(config),
+        }
+    }
 }
 impl Component for AppsComponent {
-    fn name(&self) -> &str { "sigmaos-apps" }
-    fn version(&self) -> &str { env!("CARGO_PKG_VERSION") }
-    fn initialize(&mut self) -> error::Result<()> { self.service.start() }
-    fn shutdown(&mut self) -> error::Result<()> { self.service.stop() }
+    fn name(&self) -> &str {
+        "sigmaos-apps"
+    }
+    fn version(&self) -> &str {
+        env!("CARGO_PKG_VERSION")
+    }
+    fn initialize(&mut self) -> error::Result<()> {
+        self.service.start()
+    }
+    fn shutdown(&mut self) -> error::Result<()> {
+        self.service.stop()
+    }
     fn health_check(&self) -> error::Result<()> {
-        if self.service.is_running() { Ok(()) }
-        else { Err(error::ComponentError::Service("apps service not running".to_string())) }
+        if self.service.is_running() {
+            Ok(())
+        } else {
+            Err(error::ComponentError::Service(
+                "apps service not running".to_string(),
+            ))
+        }
     }
 }
