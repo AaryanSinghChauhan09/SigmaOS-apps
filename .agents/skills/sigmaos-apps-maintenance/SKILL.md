@@ -1,6 +1,6 @@
 ---
 name: sigmaos-apps-maintenance
-description: Maintain SigmaOS-apps (system): Default curated application metadata and suite profiles
+description: "Maintain SigmaOS-apps (system): Default curated application metadata and suite profiles"
 ---
 
 # SigmaOS-apps Maintenance & Parity Skill
