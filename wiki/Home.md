@@ -1,6 +1,6 @@
 # SigmaOS-apps
 
-SigmaOS component
+Default curated application metadata and suite profiles.
 
 ## Overview
 
