@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-apps
 - **Description:** Default curated application metadata and suite profiles
-- **Implementation:** Rust crate — 1 source file(s), ~302 LOC
+- **Implementation:** Rust — 2 source file(s), ~312 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
