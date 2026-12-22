@@ -4,7 +4,7 @@ Default curated application metadata and suite profiles
 
 ## Component contract
 
-- **Provides:** application_profiles
+- **Provides:** `application_profiles`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
