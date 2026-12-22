@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Curated default applications, integrations, and application profiles
+- **Description:** Default curated application metadata and suite profiles
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-apps` · Version `0.1.0` · Kind `application_profiles` · Category `Utilities`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
