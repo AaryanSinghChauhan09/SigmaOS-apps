@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["SigmaOS Team"]
 license = "GPL-3.0-or-later"
-description = "SigmaOS apps - Default curated application metadata and suite profiles"
+description = "Default curated application metadata and suite profiles"
 
 [dependencies]
 
